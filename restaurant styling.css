@@ -1,0 +1,701 @@
+/* HOME */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    background-color:blanchedalmond;
+}
+section {
+    height: 100vh;
+    width: 100%;
+}
+section nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    right: 0;
+    left: 0;
+    background-color:aquamarine;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+
+}
+section nav #logo img{
+    width: 100px;
+    height: 70px;
+    cursor: pointer;
+    margin: 10px 0;
+
+}
+section nav ul{
+    list-style: none;
+}
+section nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+    font-family: sans-serif;
+}
+section nav ul li a{
+    text-decoration: none;
+    color:darkred;
+    font-weight: 500;
+    font-size: 17px;
+}
+ 
+section nav ul li a:hover{
+    color:blue;
+}
+section nav #icon i{
+    font-size: 18px;
+    color:darkred;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+section nav #icon i:hover{
+    color:deeppink ;
+}
+section #main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 130px;
+} 
+section #main #demo1 h1{
+    font-size: 50px;
+    font-family: sans-serif;
+    position: relative;
+    bottom: 80px;
+    right: 5px;
+    color:darkgreen;
+}
+section #main #sample1 img{
+    height: 300px;
+    width: 500px;
+    position: relative;
+    top: 80px;
+    left: 20px;
+    border-radius: 10px;
+}
+section #pond1{
+    width: 530px;
+    text-align: justify;
+    position: relative;
+    left: 70px;
+    bottom: 20px;
+    line-height: 35px;
+    font-style: italic;
+}
+section #button{
+    width: 130px;
+    position: relative;
+    left: 100px;
+    cursor: pointer;
+    padding: 10px 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    
+}
+section #button:hover{
+    transform: scale(1.1,1.1);
+}
+ section #button #ab{
+     text-decoration: none;
+} 
+
+/* ABOUT */
+
+ #main1{
+    width: 1700px;
+    height: 500px;
+    padding: 70px 0;
+}
+#main1  #sample2 img{
+      width: 400px;
+      height: 400px;
+      margin-left: 50px;
+      position: relative;
+      top: 70px;
+      border-radius: 20px;
+}
+#main1  #text h1 span{
+      font-size: 50px;
+      position: relative;
+      left:550px;
+      bottom:330px ;
+      color:red;
+}
+#main1  #text #pond2{
+      position: relative;
+      left: 550px;
+      bottom: 310px;
+      width: 600px;
+      line-height: 35px;
+      font-style: italic;
+}
+
+/* DESIGN */
+
+#main2{
+    width: 1700px;
+    height: 600px;
+    padding: 70px 0;
+} 
+
+section #main2 #demo2 h1{
+    font-family: sans-serif;
+    font-size: 50px;
+    position: relative;
+    left: 450px;
+    top: 60px;
+    color: blue;
+    
+}
+section #main2 #demo3 #sample3 img{
+    height: 250px;
+    width: 300px;
+    border-radius: 10px;
+    position: relative;
+    left: 50px;
+    top: 100px;
+}
+section #main2 #sample3 img:hover{
+    transform: scale(1.1,1.1);
+}
+section #main3 #sample4 img{
+    height: 250px;
+    width: 300px;
+    position: relative;
+    bottom: 155px;
+    left: 440px;
+    border-radius: 10px;
+}
+section #main3 #sample4 img:hover{
+    transform: scale(1.1,1.1);
+}
+section #main4 #sample5 img{
+    height: 250px;
+    width: 300px;
+    position: relative;
+    bottom: 410px;
+    left: 840px;
+    border-radius: 10px;
+}
+section #main4 #sample5 img:hover{
+    transform: scale(1.1,1.1);
+}
+
+/* MENU */
+
+section #main5{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 160px;
+    right: 10px;
+}
+section #main5 #demo4 h1{
+    font-size: 45px;
+    color:darkviolet;
+    
+}
+section #main5 #demo4 #sample6 h2{
+     font-size: 23px;
+     position: relative;
+     right: 370px;
+     top: 50px;
+     color: brown;
+     font-style: italic;
+}
+section #main5 #demo4 #pond3 ul li{
+    position: relative;
+    top: 80px;
+    right: 390px;
+    line-height: 35px;
+    font-size: 13px;
+    
+}
+section #main5 #demo4 #pond3 ul li #duck1{
+    position: relative;
+    left: 80px;
+}
+section #main5 #demo4 #pond3 ul li #rose1{
+    position: relative;
+    left: 80px;
+}
+
+section #main5 #demo4 #pond3 ul li #duck2{
+    position: relative;
+    left: 53px;
+}
+section #main5 #demo4 #pond3 ul li #rose2{
+    position: relative;
+    left: 50px;
+}
+section #main5 #demo4 #pond3 ul li #duck3{
+    position: relative;
+    left: 50px;
+}
+section #main5 #demo4 #pond3 ul li #rose3{
+    position: relative;
+    left: 50px;
+}
+section #main5 #demo4 #pond3 ul li #duck4{
+    position: relative;
+    
+}
+section #main5 #demo4 #pond3 ul li #rose4{
+    position: relative;
+    
+}
+section #main5 #demo4 #pond3 ul li #duck22{
+    position: relative;
+    left: 93px;
+}
+section #main5 #demo4 #pond3 ul li #rose22{
+    position: relative;
+    left: 90px;
+}
+section #main5 #demo4 #pond3 ul li #duck23{
+    position: relative;
+    left: 75px;
+}
+section #main5 #demo4 #pond3 ul li #rose23{
+    position: relative;
+    left: 75px;
+}
+section #main5 #demo4 #sample7{
+    position: relative;
+    bottom: 190px;
+    right: 80px;
+    font-size: 24px;
+    color: brown;
+    font-style: italic;
+}
+section #main5 #demo4 #pond3 #sun{
+    position: relative;
+    left: 290px;
+    bottom: 245px;
+}
+section #main5 #demo4 #pond3 ul li #duck4{
+    position: relative;
+    left: 35px;
+}
+section #main5 #demo4 #pond3 ul li #rose4{
+    position: relative;
+    left: 28px;
+}
+section #main5 #demo4 #pond3 ul li #duck5{
+    position: relative;
+    left: 95px;
+}
+section #main5 #demo4 #pond3 ul li #rose5{
+    position: relative;
+    left: 88px;
+}
+section #main5 #demo4 #pond3 ul li #duck6{
+    position: relative;
+    left: 78px;
+}
+section #main5 #demo4 #pond3 ul li #rose6{
+    position: relative;
+    left: 72px;
+}
+section #main5 #demo4 #pond3 ul li #duck7{
+    position: relative;
+    left: 33px;
+}
+section #main5 #demo4 #pond3 ul li #rose7{
+    position: relative;
+    left: 27px;
+}
+section #main5 #demo4 #pond3 ul li #duck8{
+    position: relative;
+    left: 60px;
+}
+section #main5 #demo4 #pond3 ul li #rose8{
+    position: relative;
+    left: 52px;
+}
+section #main5 #demo4 #pond3 ul li #duck9{
+    position: relative;
+    left: 95px;
+}
+section #main5 #demo4 #pond3 ul li #rose9{
+    position: relative;
+    left: 90px;
+}
+section #main5 #demo4 #sample8{
+    position: relative;
+    bottom: 425px;
+    left: 240px;
+    font-size: 22px;
+    font-style: italic;
+    color: brown;
+}
+section #main5 #demo4 #pond3 #moon{
+    position: relative;
+    left: 600px;
+    bottom: 480px;
+}
+section #main5 #demo4 #pond3 ul li #duck10{
+    position: relative;
+    left:85px;
+}
+section #main5 #demo4 #pond3 ul li #rose10{
+    position: relative;
+    left: 77px;
+}
+section #main5 #demo4 #pond3 ul li #duck11{
+    position: relative;
+    left: 110px;
+}
+section #main5 #demo4 #pond3 ul li #rose11{
+    position: relative;
+    left: 100px;
+}
+section #main5 #demo4 #pond3 ul li #duck12{
+    position: relative;
+    left: 90px;
+}
+section #main5 #demo4 #pond3 ul li #rose12{
+    position: relative;
+    left: 78px;
+}
+section #main5 #demo4 #pond3 ul li #duck13{
+    position: relative;
+    left: 100px;
+}
+section #main5 #demo4 #pond3 ul li #rose13{
+    position: relative;
+    left: 90px;
+}
+section #main5 #demo4 #pond3 ul li #duck14{
+    position: relative;
+    left: 40px;
+}
+section #main5 #demo4 #pond3 ul li #rose14{
+    position: relative;
+    left: 30px;
+}
+section #main5 #demo4 #pond3 ul li #duck15{
+    position: relative;
+    left: 90px;
+}
+section #main5 #demo4 #pond3 ul li #rose15{
+    position: relative;
+    left: 83px;
+}
+section #main5 #demo4 #pond3 #sample9{
+    position: relative;
+    left: 530px;
+    bottom: 660px;
+    color: brown;
+    font-size: 22px;
+    font-style: italic;
+}
+section #main5 #demo4 #pond3 #star{
+    position: relative;
+    left: 900px;
+    bottom: 710px;
+}
+section #main5 #demo4 #pond3 ul li #duck16{
+    position: relative;
+    left: 60px;
+}
+section #main5 #demo4 #pond3 ul li #rose16{
+    position: relative;
+    left: 50px;
+}
+section #main5 #demo4 #pond3 ul li #duck17{
+    position: relative;
+    left: 65px;
+}
+section #main5 #demo4 #pond3 ul li #rose17{
+    position: relative;
+    left: 50px;
+}
+section #main5 #demo4 #pond3 ul li #duck18{
+    position: relative;
+    left: 68px;
+}
+section #main5 #demo4 #pond3 ul li #rose18{
+    position: relative;
+    left: 55px;
+}
+section #main5 #demo4 #pond3 ul li #duck19{
+    position: relative;
+    left: 75px;
+}
+section #main5 #demo4 #pond3 ul li #rose19{
+    position: relative;
+    left: 62px;
+}
+section #main5 #demo4 #pond3 ul li #duck20{
+    position: relative;
+    left: 53px;
+}
+section #main5 #demo4 #pond3 ul li #rose20{
+    position: relative;
+    left: 42px;
+}
+section #main5 #demo4 #pond3 ul li #duck21{
+    position: relative;
+    left: 102px;
+}
+section #main5 #demo4 #pond3 ul li #rose21{
+    position: relative;
+    left: 90px;
+}
+
+/* GALLERY */
+
+section #main6{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 150px;
+    
+}
+section #main6 #demo5 h1{
+    font-size: 50px;
+    font-family: sans-serif;
+    color:deeppink;
+}
+section #main6 #demo5 #demo6 {
+    position: relative;
+    top: 50px;
+    right:480px;
+    height: 150px;
+    width: 150px;
+    
+}
+section #main6 #demo5 #demo6:hover{
+    transform: scale(1.1,1.1);
+}
+section #main6 #demo5 #demo7 {
+    position: relative;
+    bottom: 100px;
+    right:225px;
+    height: 150px;
+    width: 150px;
+    
+} 
+section #main6 #demo5 #demo7:hover{
+    transform: scale(1.1,1.1);
+}
+section #main6 #demo5 #demo8 {
+    position: relative;
+    bottom: 250px;
+    left: 20px;
+    height: 450px;
+    width: 100px;
+} 
+section #main6 #demo5 #demo8:hover{
+    transform: scale(1.1,1.1);
+}
+section #main6 #demo5 #demo9 {
+     position: relative;
+     left: 260px;
+     bottom: 700px;
+} 
+section #main6 #demo5 #demo9:hover{
+    transform: scale(1.1,1.1);
+}
+section #main6 #demo5 #demo10 {
+     position: relative;
+     left: 495px;
+     bottom: 980px;
+} 
+section #main6 #demo5 #demo10:hover{
+    transform: scale(1.1,1.1);
+}
+
+/* REVIEW */
+
+section #main7{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 150px;
+    right: 90px;
+
+}
+section #main7 #demo10 h1{
+    font-family: sans-serif;
+    font-size: 40px;
+    margin-left: 180px;
+    position: relative;
+    bottom: 30px;
+    color:darkred;
+    
+}
+section #main7 #demo10 #demo11{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+    position: relative;
+    right: 330px;
+
+    border-radius: 10px;
+    background-color: antiquewhite;
+}
+/* section #main7 #demo10 #demo11:hover{
+    transform: scale(1.2,1.2);
+} */
+section #main7 #demo10 #demo11 #jimin{
+    height: 150px;
+    width: 150px;
+    border-radius: 130px;
+    position: relative;
+    left: 35px;
+    top: 10px;
+}
+section #main7 #demo10 #demo11 #jimin:hover{
+    transform: scale(1.2,1.2);
+}
+section #main7 #demo10  #jimin1 {
+    position: relative;
+    right: 280px;
+    bottom: 170px;
+}
+section #main7 #demo10  #jimin2{
+    width: 250px;
+    position: relative;
+    right: 320px;
+    bottom: 165px;
+    font-style: italic;
+    
+
+}
+section #main7 #demo10 #demo12{
+    height: 350px;
+    width: 265px;
+    border: 2px solid black;
+    position: relative;
+    bottom:500px;
+    right:40px; 
+    border-radius: 10px;
+    background-color: antiquewhite;
+}
+/* section #main7 #demo10 #demo12:hover{
+    transform: scale(1.2,1.2);
+} */
+section #main7 #demo10 #demo12 #v{
+    height: 150px;
+    width: 150px;
+    border-radius: 130px;
+    position: relative;
+    left: 55px;
+    top: 10px;
+}
+section #main7 #demo10 #demo12 #v:hover{
+    transform: scale(1.2,1.2);
+}
+section #main7 #demo10  #v1 {
+    position: relative;
+    bottom: 670px;
+    left: 35px;
+    
+}
+section #main7 #demo10  #v2{
+    width: 250px;
+    position: relative;
+    bottom: 660px;
+    right: 25px;
+    font-style: italic;
+    font-family: cursive;
+
+}
+section #main7 #demo10 #demo13{
+    height: 350px;
+    width: 270px;
+    border: 2px solid black;
+    position: relative;
+    left: 270px;
+    bottom: 1000px;
+    border-radius: 10px;
+    background-color:antiquewhite;
+}
+/* section #main7 #demo10 #demo13:hover{
+    transform: scale(1.2,1.2);
+} */
+section #main7 #demo10 #demo13 #suga{
+    height: 150px;
+    width: 150px;
+    border-radius: 130px;
+    position: relative;
+    left: 60px;
+    top: 10px;
+}
+section #main7 #demo10 #demo13 #suga:hover{
+    transform: scale(1.2,1.2);
+}
+section #main7 #demo10  #suga1 {
+    position: relative;
+    bottom:1170px;
+    left: 350px;
+    
+}
+section #main7 #demo10  #suga2{
+    width: 250px;
+    position: relative;
+    bottom: 1160px;
+    left: 290px;
+    font-style: italic;
+    font-family: cursive;
+}
+section #main7 #demo10 #demo14{
+    height: 350px;
+    width: 260px;
+    border: 2px solid black;
+    position: relative;
+    left: 580px;
+    bottom: 1500px;
+    border-radius: 10px;
+    background-color:antiquewhite;
+}
+/* section #main7 #demo10 #demo14:hover{
+    transform: scale(1.2,1.2);
+} */
+section #main7 #demo10 #demo14 #jk{
+    height: 150px;
+    width: 150px;
+    border-radius: 130px;
+    position: relative;
+    left: 50px;
+    top: 10px;
+}
+section #main7 #demo10 #demo14 #jk:hover{
+    transform: scale(1.2,1.2);
+}
+section #main7 #demo10  #jk1 {
+    position: relative;
+    bottom:1670px;
+    left: 650px;
+    
+}
+section #main7 #demo10  #jk2{
+    width: 250px;
+    position: relative;
+    bottom: 1650px;
+    left: 600px;
+    font-style: italic;
+    font-family: cursive;
+
+}
+
+
+
